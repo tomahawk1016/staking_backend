@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# Foundry (if used alongside)
+out/
+broadcast/
+cache_forge/
+
+# Environment
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+coverage.json
+
+# Misc
+*.tsbuildinfo
+
+# Backend local artifacts (legacy SQLite folder, if present)
+backend/data/
+
+# Subgraph build artifacts
+subgraph/build/
+subgraph/generated/
